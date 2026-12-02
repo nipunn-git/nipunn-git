@@ -330,7 +330,7 @@ The workflow passes this token to Platane/snk. Never paste the token into this R
   <li>🥈 <strong>2nd Runner Up</strong> — Student Idea Showcase | Women Empowerment Theme</li>
   <li>🏆 <strong>Top 6</strong> — StoxraHack 2026</li>
   <li>🏅 <strong>Top 67 Nationwide</strong> — Confluence 2.0 International Innovation Hackathon</li>
-  <li>🏅 <strong>Top 2500 / 1,500,00 Nationwide</strong> — India Innovates Hackathon 2026</li>
+  <li>🏅 <strong>Top 2500 / 1,50,000 Nationwide</strong> — India Innovates Hackathon 2026</li>
   <li>🧑‍💻 <strong>ACM Webmaster</strong> — NMIMS Chandigarh</li>
 </ul>
 
